@@ -1,0 +1,9 @@
+order_id,date,region,category,quantity,unit_price,unit_cost,returned,line_revenue
+V1,2026-01-05,North,Home,2,80,50,0,160
+V2,2026-01-05,North,Home,2,80,50,2,160
+V3,2026-01-05,North,Home,-3,80,50,0,
+V4,2026-02-30,North,Home,2,80,50,0,160
+V5,2026-01-05,North,Home,2,80,abc,0,160
+V6,2026-01-05,,Home,2,80,50,0,160
+V7,2026-01-05,North,Home,2.5,80,50,0,200
+V8,2026-01-05,North,Home,2,,50,0,
