@@ -1,0 +1,14 @@
+metric,value,note
+rows_read,483,Data rows in the input file
+rows_excluded_invalid,0,Rows that failed an input check (see analysis_exclusions.csv)
+valid_transactions,483,Rows analysed
+returned_transactions,39,"Valid rows with returned = 1 (excluded from net sales, counted in return rate)"
+rows_in_net_sales,444,Valid non-returned rows
+net_sales,699180.00,"sum(quantity x unit_price), valid non-returned rows"
+cost_of_goods,454517.12,"sum(quantity x unit_cost), same rows"
+gross_profit,244662.88,net sales - cost of goods
+gross_margin_pct,0.349928,gross profit / net sales (fraction)
+return_rate,0.080745,returned valid / all valid transactions (fraction)
+groups_month_region_category,79,Rows in analysis_by_month_region_category.csv
+groups_with_zero_net_sales,1,Groups whose margin is reported as N/A
+reconciliation_ok,1,1 if group totals = overall totals and rows read = analysed + excluded
